@@ -35,4 +35,4 @@ Shares cover customers with a CustomerID.
 3. Run files 01, 02 and 03 in order.
 
 ## Data
-Chen, D. (2015). Online Retail [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33 (CC BY 4.0)
+(https://archive.ics.uci.edu/dataset/352/online%2Bretail)
